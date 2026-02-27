@@ -1,0 +1,18 @@
+symbols:
+  - EURUSD
+  - GBPUSD
+related_symbols:
+  - DXY
+  - SPX500
+feature_window: 120
+micro_depth_levels: 10
+planner_min_confidence: 0.58
+planner_min_probability: 0.57
+max_spread: 0.0004
+max_slippage: 0.0002
+messaging:
+  market_topic: market.features
+  prediction_topic: prediction.out
+  plan_topic: trade.plan
+  execution_topic: execution.state
+  exit_topic: ratchet.exit
